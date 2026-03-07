@@ -1,16 +1,106 @@
-# React + Vite
+# 🍽️ Food Recipe App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based web application that lets you search for any food and instantly discover its recipes, ingredients, nutritional info, and mouth-watering images — powered by the Spoonacular API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Demo
 
-## React Compiler
+> Coming soon / Add your live link here
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📸 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔍 **Search any food** — Type any dish or ingredient and get instant results
+- 🖼️ **Food Images** — High-quality images for every recipe
+- 📋 **Detailed Recipes** — Step-by-step cooking instructions
+- 🧂 **Ingredients List** — Full list of ingredients with quantities
+- ⚡ **Fast & Responsive** — Smooth experience on all screen sizes
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|---|---|
+| **React.js** | Frontend UI |
+| **Spoonacular API** | Food data, recipes & images |
+| **CSS / Styled Components** | Styling |
+| **Axios / Fetch** | API calls |
+
+---
+
+## 📦 Installation
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/your-username/food-recipe-app.git
+cd food-recipe-app
+```
+
+2. **Install dependencies**
+
+```bash
+npm install
+```
+
+3. **Get your Spoonacular API Key**
+
+   - Go to [https://spoonacular.com/food-api](https://spoonacular.com/food-api)
+   - Sign up and grab your free API key
+
+4. **Set up environment variables**
+
+   Create a `.env` file in the root directory:
+
+```env
+REACT_APP_SPOONACULAR_API_KEY=your_api_key_here
+```
+
+5. **Start the app**
+
+```bash
+npm start
+```
+
+The app will run on `http://localhost:3000`
+
+---
+
+## 🔑 Environment Variables
+
+| Variable | Description |
+|---|---|
+| `REACT_APP_SPOONACULAR_API_KEY` | Your Spoonacular API key |
+
+---
+
+## 📁 Project Structure
+
+```
+food-recipe-app/
+├── public/
+├── src/
+│   ├── components/       # Reusable UI components
+│   ├── pages/            # App pages
+│   ├── App.js
+│   └── index.js
+├── .env
+├── package.json
+└── README.md
+```
+
+---
+
+## 🙌 Acknowledgements
+
+- [Spoonacular API](https://spoonacular.com/food-api) for the food data
+- [React.js](https://reactjs.org/) for the frontend framework
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
